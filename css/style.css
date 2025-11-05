@@ -1,0 +1,272 @@
+/* reset */
+*{
+  margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* mobile first */
+
+/* estilos generales */
+body{
+  background-color: #25a2b8;
+  font-family: "Nunito", sans-serif;
+}
+
+/* grid general */
+.contenedor-principal{
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+}
+
+/* estilos header */
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.3rem;
+  flex-wrap: wrap;
+}
+
+
+/* logo */
+header div img{
+  display: flex;
+  width: 10rem;
+  height: auto;
+  object-fit: cover;
+}
+
+
+/* menú navegación */
+header nav ul{
+  list-style:none;
+  display: flex;
+  flex-direction: column;
+  padding-left: 1rem;
+  gap: 1rem;
+}
+
+header nav ul li a{
+  text-decoration: none;
+  color: black;
+  border-bottom: 2px groove #66ec7694;
+}
+
+.contenedor-nav{
+  display: flex;
+}
+
+.banner{
+  display: none;
+}
+
+/* estilos main */
+
+main{
+  display: grid;
+  width: 100%;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  padding:0rem;
+}
+
+main h1{
+  padding: 0rem 3rem 3.5rem 2rem;
+  justify-content:flex-start;
+  text-align:center;
+}
+
+main .grid-texto-uno, main .grid-texto-tres{
+  display:none;
+}
+
+main .grid-texto-dos{
+  text-align: center;
+  padding: 2rem 0.5rem 2rem 0.5rem;
+  margin: 5rem;
+  font-size: 30px;
+}
+
+/* estilo de segunda imagen de home */
+main div img{
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  padding: 2rem 0.5rem 2rem 0.5rem;
+  margin: 0rem 0.5rem 0rem 0.5rem;
+}
+
+.grid-img-home{
+  display: flex;
+  justify-content: center;
+}
+
+.grid-section-dos{
+  display: flex;
+  text-align: center;
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+/* mapa iframe */
+.mapa{
+  display: flex;
+  width:100%;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 20%;
+}
+
+/* mail comunicate con nosotros */
+.grid-mail{
+  display: flex;
+  justify-content: center;
+  padding-bottom:2rem;
+}
+
+/* footer */
+.grid-footer{
+  display: flex;
+  gap:10px;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  text-decoration: none;
+  color: whitesmoke;
+}
+
+
+/* page productos */
+/* grid productos */
+
+.grid-productos{
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+}
+
+/* lista de productos */
+.list-productos{
+  margin-top: 2rem;
+  margin-bottom: 3rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 0.2fr 0.2fr 0.2fr 0.2fr;
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+}
+
+/* imagenes page productos */
+.imagenes-producto{
+  display: flex;
+  justify-content: center;
+  width: 90%;
+  height: auto;
+  object-fit: cover;
+  padding: 2rem 0.2rem 2rem 0.2rem;
+}
+
+
+/* page servicio tecnico */
+
+.servicio-tecnico{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  padding: 1rem 1rem 1rem 1rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  flex-wrap: wrap;
+}
+
+.desktop{
+  display: none;
+}
+
+.video{
+  display: flex;
+  width: 10px;
+  align-items: center;
+  border-radius: 20%;
+  height: auto;
+  padding: 1rem 1rem 1rem 1rem;
+  margin-left: 1rem;
+  margin-right: 2rem;
+}
+
+
+
+/* estilos de desktop */
+@media screen and (min-width: 769px){
+
+  /* Contenedor general: página centrada y en columna */
+  .contenedor-principal{
+    display: grid;                     /* seguimos usando grid */
+    grid-template-columns: 1fr;        /* una sola columna */
+    grid-template-rows: auto 1fr auto; /* header | main | footer */
+    min-height: 100vh;
+  }
+
+  .header{
+    display: grid;
+    grid-template-columns: auto 3fr auto;  /* logo | nav | banner */
+    align-items: center;
+    column-gap: 2rem;
+  }
+
+
+  .banner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-height: 250px;
+    overflow: hidden;
+  }
+
+  .banner img{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+  /* menu horizontal en escritorio */
+  .contenedor-nav{
+    justify-self: center;
+  }
+
+  .contenedor-nav nav ul{
+    flex-direction: row;
+    gap: 2rem;
+    padding-left: 0;
+  }
+
+  main.grid-main{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+    justify-content: center;
+  }
+
+ 
+  .grid-footer{
+    justify-content: space-between;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto 1.5rem auto;
+  }
+
+/* mostrar textos desktop */
+.desktop{
+  display: flex;
+}
+
+a:hover{
+  padding: 0.3rem;
+}
+
+}
