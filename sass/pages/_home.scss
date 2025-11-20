@@ -1,0 +1,87 @@
+//VARIABLES
+@use "../utilities/variables" as *;
+
+//MIXIN
+@use "../utilities/mixin" as *;
+
+/*estilos de main*/
+header{
+  @include header;
+  /* menu de navegacion */
+  nav{
+    ul{
+      list-style:none;
+      display: flex;
+      flex-direction: column;
+      padding-left: 1rem;
+      gap: 1rem;
+    }
+    li{
+    }
+      a{
+        text-decoration: none;
+        color: black;
+        border-bottom: 2px groove #66ec7694;
+      }
+    }
+  .contenedor-nav{
+    display: flex;
+    }
+  .banner{
+  display: none;
+  }
+}
+
+/* estilos main */
+
+main{
+  display: grid;
+  width: 100%;
+  grid-template-columns: 1fr;
+  grid-template-rows: 1fr;
+  padding:0rem;
+  h1 {
+    padding: 0rem 3rem 3.5rem 2rem;
+    justify-content:flex-start;
+    text-align:center;
+  }
+    .grid-texto-uno, main .grid-texto-tres{
+    display:none;
+    }
+      .grid-texto-dos{
+  text-align: center;
+  padding: 2rem 0.5rem 2rem 0.5rem;
+  margin: 5rem;
+  font-size: 30px;
+      }
+  /* estilo de segunda imagen de home */
+  @include segunda-img-home;
+}
+
+/* mapa iframe */
+.mapa{
+  display: flex;
+  width:100%;
+  align-items: center;
+  padding: 1rem;
+  border-radius: 20%;
+}
+
+/* mail comunicate con nosotros */
+.grid-mail{
+  display: flex;
+  justify-content: center;
+  padding-bottom:2rem;
+}
+
+
+/* footer */
+.grid-footer{
+  display: flex;
+  gap:10px;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  text-decoration: none;
+  color: whitesmoke;
+}

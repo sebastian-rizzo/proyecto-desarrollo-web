@@ -1,0 +1,61 @@
+//con parametros
+@mixin border($border, $padding){
+}
+
+//sin parametros
+
+@mixin header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.3rem;
+  flex-wrap: wrap;
+}
+
+/*estilo segunda imagen home */
+@mixin segunda-img-home{
+  main{
+   div {
+    img{
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      padding: 2rem 0.5rem 2rem 0.5rem;
+      margin: 0rem 0.5rem 0rem 0.5rem;
+      }
+    }
+  }
+      .grid-img-home{
+      display: flex;
+      justify-content: center;
+    }
+    .grid-section-dos{
+      display: flex;
+      text-align: center;
+      margin-top: 1rem;
+      margin-bottom: 2rem;
+    }
+}
+
+@mixin grid-general{
+  .contenedor-principal{
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+}
+}
+
+@mixin logo{
+  header{
+    div{
+      img{
+          display: flex;
+          width: 10rem;
+          height: auto;
+          object-fit: cover;
+      }
+    }
+  }
+
+}
+

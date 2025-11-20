@@ -1,0 +1,27 @@
+/* page servicio tecnico */
+
+.servicio-tecnico{
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  padding: 1rem 1rem 1rem 1rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  flex-wrap: wrap;
+}
+
+.desktop{
+  display: none;
+}
+
+.video{
+  display: flex;
+  width: 10px;
+  align-items: center;
+  border-radius: 20%;
+  height: auto;
+  padding: 1rem 1rem 1rem 1rem;
+  margin-left: 1rem;
+  margin-right: 2rem;
+}
