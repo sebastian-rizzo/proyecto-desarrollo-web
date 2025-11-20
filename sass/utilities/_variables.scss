@@ -1,5 +1,22 @@
-//paleta de colores
+// Paleta de colores (celestes y azules)
+  $color-primary: #4ea3ff;
+  $color-primary-light: #7cc7ff;
+  $color-primary-dark: #1b4d7d;
+  $color-bg: #0c1a27;
+  $color-surface: #0f2438;
+  $color-panel: #122c45;
+  $color-text: #e5f1ff;
+  $color-accent: #8de1ff;
+  $bg-gradient: linear-gradient(135deg, #0c1a27 0%, #0f2b3f 45%, #0a1724 100%);
+  $shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.35);
+  $radius-lg: 16px;
+  $radius-md: 14px;
+  $radius-sm: 10px;
 
- $body-bg: #25a2b8;
- $font-family: "Nunito", sans-serif;
- $color-tipografia: whitesmoke;
+  // Fuente y espaciados
+  $body-bg: $color-bg;
+  $font-family: "Nunito", sans-serif;
+  $spacing-lg: 2rem;
+
+  // Breakpoints
+  $bp-md: 768px;

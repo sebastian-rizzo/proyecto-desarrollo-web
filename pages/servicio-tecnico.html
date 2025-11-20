@@ -17,47 +17,74 @@
     />
   </head>
   <body>
-    <div class="contenedor-principal">  
-          <header class="header">
-            <!-- etiqueta img para el logo -->
-            <div class="logo">
-              <img src="../img/logo.png" alt="Imagen del logo Lo de Lucas Servicio técnico y reparación de PCs"/>
-            </div>
-          <div class="banner">
-            <img src="../img/banner-desktop.jpg" alt="banner de cyber monday"/>
+  <div class="contenedor-principal">
+    <header class="header">
+      <div class="logo">
+        <a href="../index.html">
+          <img src="../img/logo.png" alt="Lo de Lucas, servicio técnico y venta de PCs">
+        </a>
+      </div>
+      <div class="banner">
+        <img src="../img/banner-desktop.jpg" alt="Banner promo">
+      </div>
+      <nav class="navbar navbar-expand-md navbar-dark bg-dark w-100">
+        <button class="navbar-toggler ms-auto" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="./productos.html">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="./servicio-tecnico.html">Servicio técnico</a></li>
+          </ul>
         </div>
-          <!-- etiqueta para menú de navegación -->
-          <div class="contenedor-nav">
-            <nav>
-                <ul>
-                  <div class="item-uno">
-                    <li>
-                      <a class="home" href="index.html">Home</a>
-                    </li>
-                  </div>
-                  <div class="item-dos">
-                    <li>
-                      <a class="productos" href="./pages/productos.html">Productos</a>
-                    </li>
-                  </div>
-                  <div class="item-tres">
-                    <li>
-                      <a class="servicios" href="./pages/servicio-tecnico.html">Servicio técnico</a>
-                    </li>
-                  </div>  
-                </ul>
-              </nav>
-          </div>
-          </header>
-          <main class="grid-main">
+      </nav>
+    </header>
+
+    <main class="grid-main">
             <div> 
               <div class="grid-h1">
                 <h1>Lo de Lucas - Servicio técnico y venta de PCs</h1>
               </div>
               
               <div class="grid-img-home">
-                <img src="img/img-home.png" alt="" />
+                <img src="../img/reparacion-pc.png" alt="Técnico reparando una PC de escritorio" />
               </div>
+            </div>
+
+            <div class="contact-card">
+              <h2>Escribinos</h2>
+              <form>
+                <div class="mb-3">
+                  <label for="nombreServ" class="form-label">Nombre y apellido</label>
+                  <input type="text" class="form-control" id="nombreServ" placeholder="Tu nombre completo" required>
+                </div>
+                <div class="mb-3">
+                  <label for="emailServ" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="emailServ" placeholder="nombre@mail.com" required>
+                </div>
+                <div class="mb-3">
+                  <label for="servicioServ" class="form-label">¿Qué necesitás?</label>
+                  <select class="form-select" id="servicioServ" required>
+                    <option value="" selected disabled>Elegí una opción</option>
+                    <option>Reparación / diagnóstico</option>
+                    <option>Optimización / limpieza</option>
+                    <option>Armado / upgrade</option>
+                    <option>Backup / datos</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label for="mensajeServ" class="form-label">Contanos más</label>
+                  <textarea class="form-control" id="mensajeServ" rows="3" placeholder="Equipo, problema, urgencia..." required></textarea>
+                </div>
+                <div class="form-check mb-3">
+                  <input class="form-check-input" type="checkbox" value="" id="aceptoServ" required>
+                  <label class="form-check-label" for="aceptoServ">
+                    Acepto ser contactado por Lo de Lucas.
+                  </label>
+                </div>
+                <button type="submit" class="btn btn-contact w-100">Enviar consulta</button>
+              </form>
             </div>
 
             <!-- sección introductoria -->
@@ -81,43 +108,46 @@
             </div>
         <!-- sección específica para descripción de servicios -->
         <section class="servicio-tecnico">
-          <p class="desktop">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-          <p class="desktop">Labore, consectetur iure, illum suscipit expedita repudiandae eos quia autem cum quod illo repellendus dolor, eum vel cupiditate tempora!</p>
-          <p class="desktop">Explicabo, laboriosam mollitia?</p>
-          <p class="desktop">Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-          <p class="desktop">Fugit, rerum quos deserunt possimus veniam nemo doloribus totam!
-          <p>Maxime, odit necessitatibus.</p>
-          <p>Laboriosam adipisci quaerat magnam ad necessitatibus facere libero, ipsa vel</p>
+          <p class="desktop">Mantenimiento preventivo y limpieza profunda para equipos que se recalientan o hacen ruido.</p>
+          <p class="desktop">Upgrade con SSD y RAM pensando en oficina, home office y gaming, con asesoría de compatibilidad.</p>
+          <p class="desktop">Armado a medida: elegimos componentes equilibrados para tu presupuesto y necesidad real.</p>
+          <p class="desktop">Recuperación de datos y backups programados para que tu información esté siempre segura.</p>
+          <p class="desktop">Instalación de sistemas operativos, drivers y antivirus configurados al detalle.</p>
+          <p>Soporte remoto y presencial con diagnóstico claro, presupuesto cerrado y garantía por escrito.</p>
+          <p>Somos del barrio: respuesta rápida y comunicación directa durante cada reparación.</p>
         </section>
                   
 
             <!-- link mailto comunicate con nosotros -->
-            <div class="grid-mail">
-              <section>
-                <a href="mailto:info@lodelucas.com" class="btn btn-dark">Comunicate con nosotros</a>
-              </section>
-            </div>
-          </main>
+        <div class="grid-mail">
+          <section>
+            <a href="mailto:info@lodelucas.com" class="btn btn-dark">Comunicate con nosotros</a>
+          </section>
+        </div>
+      </main>
 
-          <!-- footer: derechos reservados y redes sociales -->
-          <div class="grid-footer">
-            <footer>
-              <div class="grid-footer-uno">
-                <p>Todos los derechos reservados 2025.</p>
-              </div>
-              <div class="grid-footer-dos">
-                <h4>Nuestras redes sociales</h4>
-              </div>
-              <div class="grid-footer-dos-uno">
-                <a href="https://instagram.com" target="_blank">Instagram</a>
-              </div>
-              <div class="grid-footer-dos-dos">
-                <a href="https://facebook.com" target="_blank">Facebook</a>
-              </div>   
-            </footer>
+      <!-- footer: derechos reservados y redes sociales -->
+      <div class="grid-footer">
+        <footer>
+          <div class="grid-footer-uno">
+            <p>Todos los derechos reservados 2025.</p>
           </div>
+          <div class="grid-footer-dos">
+            <h4>Nuestras redes sociales</h4>
+          </div>
+          <div class="grid-footer-dos-uno">
+            <a href="https://instagram.com" target="_blank">Instagram</a>
+          </div>
+          <div class="grid-footer-dos-dos">
+            <a href="https://facebook.com" target="_blank">Facebook</a>
+          </div>
+        </footer>
+      </div>
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <a class="floating-whatsapp" aria-label="WhatsApp">
+      <img src="../img/logo-whatsapp.jpg" alt="WhatsApp">
+    </a>
   </body>
 </html>

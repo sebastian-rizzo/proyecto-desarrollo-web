@@ -5,5 +5,10 @@
 //home
 @use "pages/home";
 
+//mq-desktop
+@use "layout/mq-tablet";
+@use "layout/mq-desktop";
 
- 
+@use "pages/productos";
+
+@use "pages/servicio-tecnico";

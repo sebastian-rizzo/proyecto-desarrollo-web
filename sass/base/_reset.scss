@@ -11,8 +11,14 @@
 /* mobile first */
 
 /* estilos generales */
+html{
+  background: $bg-gradient;
+  min-height: 100%;
+}
+
 body{
-  background-color: $body-bg;
+  background: $bg-gradient;
   font-family: $font-family;
-  color: $color-tipografia;
+  color: $color-text;
+  overflow-x: hidden;
 }

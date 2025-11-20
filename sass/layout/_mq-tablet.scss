@@ -1,0 +1,10 @@
+@use "../utilities/variables" as *;
+
+@media screen and (min-width: 600px) and (max-width: 1023px) {
+
+  /* Mostrar imágenes en tablet */
+  main.grid-main .grid-img-home{ display: flex; }
+  .imagenes-producto{
+    display: flex;
+  }
+}
